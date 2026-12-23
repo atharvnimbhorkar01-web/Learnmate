@@ -1,0 +1,13 @@
+{
+  "name": "learnmate-cbse-classroom",
+  "version": "1.0.0",
+  "description": "LearnMate Class 10 CBSE Classroom with secure Gemini API backend proxy (zero external dependencies).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:backend": "node test-backend.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

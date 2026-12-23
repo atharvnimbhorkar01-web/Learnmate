@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <meta name="description" content="LearnMate — A focused Class 10 CBSE learning space built on discipline, clarity, and daily work." />
+  <title>LearnMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal top bar -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="LearnMate home">LEARNMATE</a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <button data-nav="learning">Subjects</button>
+        <button data-nav="resources">PYQs</button>
+        <button data-nav="tutor">Chapter Notes</button>
+        <button id="navClassroomBtn" type="button">Classroom</button>
+        <button data-nav="settings">Settings</button>
+      </nav>
+
+      <div class="nav-actions">
+        <label class="nav-search" aria-label="Search chapters">
+          <input id="globalSearch" type="search" placeholder="Search chapter…" autocomplete="off" />
+        </label>
+        <button class="nav-cta" data-nav="learning">Start Learning</button>
+      </div>
+
+      <button class="mobile-menu" id="mobileMenu" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         HOME
+         ================================================================ -->
+    <section class="page active" id="page-home">
+
+      <!-- 1. HERO -->
+      <section class="hero">
+        <div class="wrap hero-inner">
+          <p class="hero-tag reveal">CBSE Class 10 · 2026–27</p>
+          <h1 class="hero-headline reveal">
+            Study like<br />
+            your future<br />
+            <span>depends on it.</span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p class="hero-sub">
+              Most students wait to feel ready. LearnMate is built for the ones
+              who open the book anyway — understand every concept from scratch,
+              catch mistakes before exam day, and do the work quietly.
+            </p>
+            <div class="hero-cta-group">
+              <button class="btn btn-solid" data-nav="learning">Start Learning</button>
+              <button class="btn btn-quiet" data-nav="tutor">Talk to Tutor</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. QUOTE SECTION 1 — DAVID GOGGINS -->
+      <section class="grind" id="section-grind">
+        <div class="grind-media">
+          <img class="grind-img-dark" src="assets/images/goggins-ultramarathon.jpg" alt="David Goggins walking through exhaustion during an ultramarathon" />
+          <img class="grind-img-light" src="assets/images/goggins-light.jpg" alt="Portrait of David Goggins" />
+          <div class="grind-fade" aria-hidden="true"></div>
+        </div>
+
+        <div class="grind-content">
+          <div class="grind-bar reveal-line" aria-hidden="true"></div>
+          <blockquote class="grind-quote reveal" id="quoteOne">
+            "You are in danger of living a life so comfortable and soft, that you will die without ever realizing your true potential."
+          </blockquote>
+          <cite class="quote-author" id="quoteOneAuthor">— David Goggins</cite>
+        </div>
+      </section>
+
+      <!-- 3. QUOTE SECTION 2 — STANDALONE EDITORIAL QUOTE -->
+      <section class="quote-section quote-section-mid" id="section-quote-two">
+        <div class="wrap">
+          <blockquote class="editorial-quote reveal" id="quoteTwo">
+            "Discipline beats motivation when motivation disappears."
+          </blockquote>
+          <div class="quote-meta-row">
+            <cite class="quote-author" id="quoteTwoAuthor"></cite>
+            <button type="button" class="quote-next" id="quoteTwoNext" aria-label="Next quote">01 / 06 · Next</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. QUOTE SECTION 3 — DISCIPLINE / CONSISTENCY QUOTE -->
+      <section class="quote-section quote-section-band" id="section-quote-three">
+        <div class="wrap">
+          <blockquote class="editorial-quote editorial-quote-large reveal" id="quoteThree">
+            "Don't count the hours. Make the hours count."
+          </blockquote>
+          <div class="quote-meta-row quote-meta-center">
+            <cite class="quote-author" id="quoteThreeAuthor"></cite>
+            <button type="button" class="quote-next" id="quoteThreeNext" aria-label="Next quote">04 / 06 · Next</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TRANSITION TO LEARNMATE -->
+      <section class="transition">
+        <div class="wrap">
+          <div class="transition-grid">
+            <h2 class="reveal">Now turn that ambition into understanding.</h2>
+            <div class="transition-copy reveal">
+              <p>
+                LearnMate is your personal Class 10 CBSE tutor. Pick a subject,
+                choose a chapter, check the mistakes students usually make, attach
+                your own slides or notes, and learn at your pace.
+              </p>
+              <div class="transition-actions">
+                <button class="btn btn-solid" data-nav="learning">Start Learning</button>
+                <button class="btn btn-quiet" data-nav="resources">Browse PYQs</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="method-steps reveal">
+            <div>
+              <b>01</b>
+              <p>See the common traps before the lesson begins.</p>
+            </div>
+            <div>
+              <b>02</b>
+              <p>Build the concept in clear Hinglish, zero blind ratta.</p>
+            </div>
+            <div>
+              <b>03</b>
+              <p>Solve competency and case-based board questions.</p>
+            </div>
+            <div>
+              <b>04</b>
+              <p>Correct weak spots and retest until it sticks.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SIX SUBJECTS — ARCHITECTURAL 3×2 EDITORIAL GRID -->
+      <section class="subjects-home">
+        <div class="wrap">
+          <div class="subjects-head reveal">
+            <div>
+              <p class="section-eyebrow">CBSE Class 10 Curriculum</p>
+              <h2>All six subjects</h2>
+            </div>
+            <button class="btn btn-quiet btn-compact" data-nav="learning">Full syllabus</button>
+          </div>
+          <div class="subjects-matrix" id="homeSubjects"></div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ================================================================
+         SUBJECT LIBRARY
+         ================================================================ -->
+    <section class="page" id="page-learning">
+      <div class="wrap subpage">
+        <div class="subpage-head">
+          <h1>Choose a subject</h1>
+          <p>Browse all six CBSE Class 10 areas or search any chapter directly.</p>
+          <label class="wide-search">
+            <input id="subjectSearch" type="search" placeholder="Search Mathematics, Life Processes, Political Parties…" />
+            <kbd>⌘K</kbd>
+          </label>
+        </div>
+        <div class="list-count" id="subjectCount">6 subjects</div>
+        <div class="subjects-matrix" id="allSubjects"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         CHAPTER SELECTION
+         ================================================================ -->
+    <section class="page" id="page-chapters">
+      <div class="wrap subpage">
+        <button class="back-link" data-nav="learning">← All subjects</button>
+
+        <div class="chapter-header">
+          <div>
+            <p class="chapter-kicker" id="chapterKicker">SUBJECT</p>
+            <h1 id="chapterTitle">Mathematics</h1>
+          </div>
+          <p class="chapter-desc" id="chapterDescription"></p>
+        </div>
+
+        <div class="chapter-layout">
+          <div class="chapter-main">
+            <div class="chapter-toolbar">
+              <h2>Chapters &amp; units</h2>
+              <input class="inline-search" id="chapterSearch" type="search" placeholder="Filter chapters…" />
+            </div>
+
+            <div id="chapterGroups" class="chapter-groups"></div>
+
+            <div class="custom-topic-box">
+              <h3>Topic not listed?</h3>
+              <p>Type any chapter, theorem, poem, or doubt to open a tutor room for it.</p>
+              <div class="custom-topic-form">
+                <input id="customTopic" type="text" placeholder="Type chapter or topic name…" />
+                <button class="btn btn-solid" id="openCustomTopic">Open Topic</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chapter-aside">
+            <div class="aside-block">
+              <h3>How every chapter runs</h3>
+              <ol class="route-list">
+                <li><b>01</b><span>Common mistakes first</span></li>
+                <li><b>02</b><span>Concept from basics</span></li>
+                <li><b>03</b><span>NCERT &amp; standard practice</span></li>
+                <li><b>04</b><span>Competency &amp; case-based</span></li>
+                <li><b>05</b><span>Chapter check-up</span></li>
+              </ol>
+            </div>
+            <div class="aside-block muted">
+              <strong>Your own notes</strong>
+              <p>Attach topper slides, PDFs, or class notes inside any chapter’s tutor room.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         AI TUTOR ROOM
+         ================================================================ -->
+    <!-- ================================================================
+         CLASSROOM WORKSPACE (Replaces old basic tutor screen)
+         ================================================================ -->
+    <section class="page" id="page-tutor">
+      <div class="wrap classroom-wrap">
+        <!-- Classroom Top Bar -->
+        <div class="classroom-topbar">
+          <div class="classroom-heading">
+            <button class="back-link classroom-back" id="tutorBack">← Back to chapters</button>
+            <div class="classroom-meta">
+              <span class="classroom-subject" id="classroomSubject">SUBJECT</span>
+              <span class="classroom-sep" aria-hidden="true">/</span>
+              <span class="classroom-chapter" id="classroomChapter">Select a chapter</span>
+            </div>
+            <h1 id="tutorTitle">Classroom</h1>
+          </div>
+
+          <div class="classroom-controls">
+            <span class="status-tag vanguard-status" id="backendStatusTag" data-state="connecting" role="status" aria-live="polite"><span class="vanguard-dot" aria-hidden="true"></span><span class="vanguard-text">VANGUARD CONNECTING...</span></span>
+            <button type="button" class="btn btn-solid" id="enterClassroomBtn">
+              ENTER CLASSROOM
+            </button>
+            <button type="button" class="btn btn-outline board-toggle-btn" id="openBoardBtn" aria-controls="classroomBoard" aria-expanded="false">
+              MY NOTES
+            </button>
+          </div>
+        </div>
+
+        <!-- Classroom Grid: Large Central Teaching Area + Dedicated Tutor Rail -->
+        <div class="classroom-grid" id="classroomGrid">
+          <!-- LARGE CENTRAL TEACHING AREA (Primary Visual Focus) -->
+          <div class="teaching-area" role="region" aria-label="Teaching Workspace">
+            <nav class="stage-tabs" role="tablist" aria-label="Lesson stages">
+              <button type="button" role="tab" class="stage-tab active" data-stage="notes" aria-selected="true">Chapter Notes</button>
+              <button type="button" role="tab" class="stage-tab" data-stage="prepare" aria-selected="false">Before You Begin</button>
+              <button type="button" role="tab" class="stage-tab" data-stage="learn" aria-selected="false">Concept &amp; Method</button>
+              <button type="button" role="tab" class="stage-tab" data-stage="pyq" aria-selected="false">PYQ Archive</button>
+              <button type="button" role="tab" class="stage-tab" data-stage="practice" aria-selected="false">Practice &amp; Mastery</button>
+            </nav>
+
+            <div class="teaching-canvas" id="teachingCanvas">
+              <!-- Populated dynamically by script.js using built-in subject knowledge + real PYQ index -->
+            </div>
+          </div>
+
+          <!-- DEDICATED TUTOR CONVERSATION PANEL -->
+          <aside class="tutor-rail" aria-label="Tutor Conversation">
+            <div class="tutor-rail-head">
+              <div>
+                <strong>LearnMate Tutor</strong>
+                <small id="chatChapter">No chapter selected</small>
+              </div>
+              <div class="chat-head-right">
+                <span class="mode-tag" id="chatModeLabel">Hinglish</span>
+                <button type="button" class="icon-btn" id="clearChat" title="Clear conversation">Reset</button>
+              </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages"></div>
+
+            <div class="chat-suggestions" id="chatSuggestions">
+              <button type="button" data-prompt="Explain the common mistakes and prerequisites first.">Mistakes &amp; prereqs</button>
+              <button type="button" data-prompt="Teach this concept from basics in Hinglish with one example.">Teach from basics</button>
+              <button type="button" data-prompt="Give me a competency-based question to try on my own.">Try a question</button>
+            </div>
+
+            <form class="chat-composer" id="chatForm">
+              <div class="composer-attachments" id="uploadedFiles" aria-live="polite"></div>
+              <div class="composer-row">
+                <label class="attach-btn" for="chapterFiles" title="Attach optional PDF, slides, image, or notes" aria-label="Attach optional file">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                  <input id="chapterFiles" type="file" multiple accept=".pdf,.ppt,.pptx,.png,.jpg,.jpeg,.docx,.txt,.md" />
+                </label>
+                <button class="mic-btn" id="micButton" type="button" title="Speak your doubt" aria-label="Voice input">Mic</button>
+                <input id="chatInput" placeholder="Type a question or ask for a hint / next step…" autocomplete="off" />
+                <button class="send-btn" type="submit">Send</button>
+              </div>
+            </form>
+
+            <p class="chat-foot-note">
+              Ask anything here to open a fresh Vanguard lesson inside <strong>Classroom</strong>. Open <strong>MY NOTES</strong> anytime for rough work. <button type="button" data-nav="settings" class="inline-link">Settings</button>.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================================================================
+         DEDICATED FULL-PAGE DIGITAL CLASSROOM
+         ================================================================ -->
+    <section class="page" id="page-classroom" aria-label="Digital Classroom">
+      <div class="cr-shell" id="classroomShell">
+        <header class="cr-topbar">
+          <div class="cr-topbar-left">
+            <button type="button" class="back-link" id="crBackBtn">← Chapter Notes</button>
+            <div class="cr-meta">
+              <span class="classroom-subject" id="crSubject">SUBJECT</span>
+              <span class="classroom-sep" aria-hidden="true">/</span>
+              <span class="classroom-chapter" id="crChapter">General</span>
+            </div>
+          </div>
+          <div class="cr-topbar-right">
+            <span class="status-tag vanguard-status" id="crBackendStatus" data-state="connecting" role="status" aria-live="polite"><span class="vanguard-dot" aria-hidden="true"></span><span class="vanguard-text">VANGUARD CONNECTING...</span></span>
+            <button type="button" class="btn btn-outline cr-top-btn" id="crMyNotesBtn" aria-controls="classroomBoard" aria-expanded="false">My Notes</button>
+            <button type="button" class="btn btn-solid cr-top-btn" id="crFullscreenBtn">Fullscreen</button>
+          </div>
+        </header>
+
+        <nav class="cr-lesson-nav" id="crLessonNav" aria-label="Classroom lesson navigation"></nav>
+
+        <div class="cr-workspace">
+          <!-- LARGE INTERACTIVE TEACHING BOARD -->
+          <div class="cr-board-area" role="region" aria-label="Interactive Classroom Teaching Board">
+            <div class="cr-board-canvas" id="classroomStage"></div>
+          </div>
+
+          <!-- DEDICATED CLASSROOM TUTOR CHAT RAIL -->
+          <aside class="cr-chat-rail" aria-label="Classroom Tutor Chat">
+            <div class="tutor-rail-head">
+              <div>
+                <strong>VANGUARD — YOUR AI TUTOR</strong>
+                <small id="crChatSubtitle">Live dynamic teaching</small>
+              </div>
+              <div class="chat-head-right">
+                <span class="mode-tag" id="crModeLabel">Hinglish</span>
+                <button type="button" class="icon-btn" id="crClearChat" title="Reset classroom chat">Reset</button>
+              </div>
+            </div>
+
+            <div class="chat-messages" id="crChatMessages"></div>
+
+            <div class="chat-suggestions" id="crChatSuggestions"></div>
+
+            <form class="chat-composer" id="crChatForm">
+              <div class="composer-attachments" id="crUploadedFiles" aria-live="polite"></div>
+              <div class="composer-row">
+                <label class="attach-btn" for="crChapterFiles" title="Attach optional notes, PDF, or image" aria-label="Attach optional file">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                  <input id="crChapterFiles" type="file" multiple accept=".pdf,.ppt,.pptx,.png,.jpg,.jpeg,.docx,.txt,.md" />
+                </label>
+                <input id="crChatInput" placeholder="Ask Vanguard to teach any topic or solve a doubt…" autocomplete="off" />
+                <button class="send-btn" type="submit">Teach</button>
+              </div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         STUDY MATERIALS
+         ================================================================ -->
+    <section class="page" id="page-resources">
+      <div class="wrap subpage">
+        <div class="subpage-head">
+          <h1>PYQs &amp; official syllabus</h1>
+          <p>Your bundled 2022–2026 PDFs alongside the official CBSE 2026–27 curriculum links.</p>
+        </div>
+
+        <div class="list-count">Bundled PYQ PDFs</div>
+        <div class="resource-grid" id="userMaterials"></div>
+
+        <div class="list-count spacer-top">Official CBSE 2026–27 curriculum</div>
+        <div class="official-index" id="officialLinks"></div>
+
+        <p class="resource-note">
+          PYQ PDFs cover earlier exam years (2022–2026). Check older questions against the latest 2026–27 curriculum above before treating them as final board practice.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SETTINGS
+         ================================================================ -->
+    <section class="page" id="page-settings">
+      <div class="wrap subpage">
+        <div class="subpage-head">
+          <h1>Tutor settings</h1>
+          <p>Choose your teaching language and browser voice for spoken previews.</p>
+        </div>
+
+        <div class="settings-grid">
+          <section class="panel">
+            <div class="panel-kicker">Language</div>
+            <h2>Teaching mode</h2>
+            <div class="choice-row" id="languageChoices">
+              <button class="choice active" data-lang="hinglish">Hinglish</button>
+              <button class="choice" data-lang="english">English</button>
+              <button class="choice" data-lang="hindi">Hindi</button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-kicker">Voice</div>
+            <h2>Spoken tutor preview</h2>
+            <label class="field-label" for="voiceSelect">Browser voice</label>
+            <select id="voiceSelect" class="settings-select">
+              <option>Loading voices…</option>
+            </select>
+            <div class="voice-rate-row">
+              <label for="voiceRate">Speed</label>
+              <strong id="rateValue">1.0×</strong>
+            </div>
+            <input id="voiceRate" type="range" min="0.75" max="1.2" step="0.05" value="1" />
+            <button class="btn btn-outline btn-preview" id="previewVoice">Preview voice</button>
+            <p class="panel-footnote" id="voiceSupport">Uses your browser’s built-in speech synthesis.</p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-kicker">Teaching style</div>
+            <h2>How LearnMate works</h2>
+            <p class="panel-text">Direct, energetic, patient with fundamentals, Hinglish-friendly, and strict about exam traps — without imitating any creator’s voice or persona.</p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-kicker">Backend</div>
+            <h2>Live AI status</h2>
+            <p class="panel-text">No API key is stored in frontend JavaScript. Run <code>node server.js</code> with your server key configured in <code>.env</code> (see README.md) to activate Vanguard live tutoring at <code>/api/tutor</code>.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- Slide-out CLASSROOM BOARD Scratchpad -->
+  <div class="board-backdrop" id="boardBackdrop" hidden></div>
+  <aside class="classroom-board" id="classroomBoard" aria-label="Classroom Board scratchpad" aria-hidden="true">
+    <div class="board-head">
+      <div>
+        <span class="board-kicker">Classroom Board · Notes &amp; Working</span>
+        <strong id="boardChapterLabel">Classroom Board</strong>
+      </div>
+      <div class="board-actions">
+        <button type="button" class="board-action-btn" id="clearBoardBtn">Clear</button>
+        <button type="button" class="board-action-btn board-close-btn" id="closeBoardBtn" aria-label="Close Classroom Board">Close</button>
+      </div>
+    </div>
+    <p class="board-hint">Notes and calculations save automatically for this chapter in your browser.</p>
+    <textarea id="boardTextarea" class="board-textarea" placeholder="Write rough steps, equations, diagrams in text, formulas, or revision notes here...&#10;&#10;Example:&#10;Given: a = 5, d = 3&#10;a_n = a + (n - 1)d" spellcheck="false"></textarea>
+    <div class="board-foot">
+      <span id="boardStatus">Saved locally</span>
+      <span id="boardCharCount">0 chars</span>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a href="#home" class="brand" data-nav="home">LEARNMATE</a>
+      <div class="footer-links">
+        <button data-nav="learning">Subjects</button>
+        <button data-nav="resources">PYQs</button>
+        <button data-nav="tutor">Tutor</button>
+        <button data-nav="settings">Settings</button>
+      </div>
+      <span class="footer-copy">CBSE Class 10 · 2026–27</span>
+    </div>
+  </footer>
+
+  <!-- Fixed bottom-right Dark / Light toggle -->
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+    <span id="themeLabel">Light</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/pyq-index.js"></script>
+  <script src="data/sessions-library.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

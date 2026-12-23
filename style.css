@@ -1875,7 +1875,11 @@ a {
   transition: opacity 0.45s var(--ease), transform 0.2s linear;
 }
 
-html[data-theme="dark"] .grind-img-dark { opacity: 1; }
+html[data-theme="dark"] .grind-img-dark {
+  opacity: 1 !important;
+  display: block !important;
+  visibility: visible !important;
+}
 html[data-theme="dark"] .grind-img-light { opacity: 0; pointer-events: none; }
 
 html[data-theme="light"] .grind-img-dark { opacity: 0; pointer-events: none; }
